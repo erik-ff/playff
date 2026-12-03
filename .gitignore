@@ -1,0 +1,7 @@
+# calibration tooling + reference data stay local
+tools/
+metrics/
+compare/
+doc/
+Makefile
+freight-ref/
